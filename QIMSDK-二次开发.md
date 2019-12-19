@@ -9,6 +9,7 @@
    git clone https://github.com/startalkIM/libqimkitvendor-ios.git
    git clone https://github.com/startalkIM/libqimopenssl-ios.git
    git clone https://github.com/startalkIM/libqimuikit-ios.git
+   git clone https://github.com/startalkIM/QIMReactNativeLibrary.git
    ```
 3. 修改Podfile文件
    ```
@@ -21,10 +22,10 @@
       pod 'QIMKitVendor', path: './libqimkitvendor-ios'
       pod 'QIMDataBase', path: './libqimdatabase-ios'
       pod 'QIMCommonCategories', path: './libqimcommoncategories-ios'
-
+      pod 'QIMReactNativeLibrary', path: './QIMReactNativeLibrary'
     else
       puts '线上release方式'
-      pod 'QIMUIKit', '~> 2.0'
+      pod 'QIMUIKit', '~> 4.0'
     end
    ```
 4. 在项目根目录执行`debug=1 pod install`
