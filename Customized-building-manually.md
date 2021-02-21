@@ -152,7 +152,7 @@ git clone https://github.com/startalkIM/libqimcommoncategories-ios.git
 
 To calculate the dependencies of IMSDK-iOS, execute command:
 
-```debug=true pod install``
+```debug=true pod install```
 
 the expected output is:
 
@@ -166,3 +166,12 @@ Pod installation complete! There are 7 dependencies from the Podfile and 48 tota
 
 [!] Your project does not explicitly specify the CocoaPods master specs repo. Since CDN is now used as the default, you may safely remove it from your repos directory via `pod repo remove master`. To suppress this warning please add `warn_for_unused_master_specs_repo => false` to your Podfile.
 ```
+
+## Some extra build setting for emulator run in arm64
+
+Due to many dynamic libraries (especially Alipay-framework) still compiled under x86_64 arch, if you need to run emulator in XCode for Apple M1 hardware, some extra configure needed to set:
+
+1. set ``Build Active Architecture Only`` in ``Build Setting`` to ``No`` for both IMSDK-iOS project and Pods project
+2. set ``Excluded Architectures`` to ``arm64`` for IMSDK-iOS project
+
+That's it, good luck!
