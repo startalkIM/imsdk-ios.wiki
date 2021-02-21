@@ -1,4 +1,4 @@
-###
+
 + Set working path and env
 ```
 echo $STKIOSDIR=/path/to/you/workdir
@@ -39,8 +39,11 @@ cp $STKIOSDIR/imsdk-ios/RTLabel.* $STKIOSDIR/imsdk-ios/libqimuikit-ios/QIMUIKit/
 https://github.com/gtouchgogo/imsdk-ios/blob/master/RTLabel.h  
 https://github.com/gtouchgogo/imsdk-ios/blob/master/RTLabel.m  
 
++ Open project in Xcode 
+> **File** -> **Open** -> select **IMSDK-iOS.xcworkspace** -> **open**
+
 + Add RTLabel in compile source
-```
- **Build Phases** -> **Compile Sources** ->  **"+"** -> **Add Other** -> select RTLabel.m in $STKIOSDIR/imsdk-ios/RTLabel.m -> **finish**
-```
+
+> **Build Phases** -> **Compile Sources** ->  **"+"** -> **Add Other** -> select RTLabel.m in $STKIOSDIR/imsdk-ios/RTLabel.m -> **finish**
+
 + Build && Run project in XCode.
