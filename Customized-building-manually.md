@@ -174,4 +174,6 @@ Due to many dynamic libraries (especially Alipay-framework) still compiled under
 1. set ``Build Active Architecture Only`` in ``Build Setting`` to ``No`` for both IMSDK-iOS project and Pods project
 2. set ``Excluded Architectures`` to ``arm64`` for IMSDK-iOS project
 
-That's it, good luck!
+## ios emulator 13.7+ problem
+
+Current emulator version > 13.7 will not run under M1 + Xcode combo, still don't know why, may be Apple's bug, you need to downgrade or download 13.7 emulator to do the emulate development.
