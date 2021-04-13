@@ -4,8 +4,8 @@
 ## Set working path and environment
 
 ```
-export $STKIOSDIR=/path/to/you/workdir
-export $debug=true
+export STKIOSDIR=/path/to/you/workdir
+export debug=true
 ```
 
 replace `/path/to/your/workdir` with your build and compile directory.
